@@ -33,3 +33,7 @@ When launching coal launcher for the first time you are going to be greeted with
 <img src="https://raw.githubusercontent.com/Bobuxstation/Coal-Launcher/main/assets/coallaunchermarket.png" style="height: 300px; width: 500px; border-radius: 5px;box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);"></img>
 
 Add games to your collection by opening the "Market" screen. In the market screen, games will be shown in cards which shows the: game name, publisher and the detail. To download a game, click the card, it will automatically download the game and add it to your "Collections" screen. While the game is downloading, DO NOT close the market page this will stop the downloading of the game.
+
+## Adding your own games to the launcher
+
+Adding your own games to the launcher is very easy! The add game menu is located in the "Options" screen. fill each text box according to what it says and then press the add game button.
