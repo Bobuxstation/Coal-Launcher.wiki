@@ -3,7 +3,7 @@
 This page will be giving documentation on how to make your own game provider.
 
 ## Creating a custom game provider
-Game providers provide games to show on the market page, the game provider can be changed on the options page. Game providers are basically JSON files which can be put on any hosting provider or can be a local file.
+Game providers provide games to show on the market page. They are basically just JSON files which can be put on any hosting provider or can be a local file.
 ```
 {
     "items":[{
