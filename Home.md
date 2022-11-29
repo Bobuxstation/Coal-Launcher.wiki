@@ -4,7 +4,7 @@ This wiki page will show the basics of coal launcher and a documentation for dev
 
 ## How To Run
 Coal launcher has pre compiled installers and portable executables for Windows and a few linux distros.
-but if your platform is not listed in the release binaries you may need to manually run it using node.js and npm
+but if your platform is not listed in the release binaries you may need to manually run the source code using node.js and npm
 
 Before running, download all dependencies by typing:
 
@@ -28,7 +28,7 @@ npm run dist
 
 <img src="https://raw.githubusercontent.com/Bobuxstation/Coal-Launcher/main/assets/coallaunchergame.png" style="height: 300px; width: 500px; border-radius: 5px;box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);"></img>
 
-When launching coal launcher for the first time you are going to be greeted with the "Collections" screen. The "Collections" screen will be empty, and you can games by going to the market or manually adding a game in the "Options" screen
+When launching coal launcher for the first time you are going to be greeted with the "Collections" screen. The "Collections" screen will be empty, and you can add games by going to the market or manually adding a game in the "Options" screen
 
 <img src="https://raw.githubusercontent.com/Bobuxstation/Coal-Launcher/main/assets/coallaunchermarket.png" style="height: 300px; width: 500px; border-radius: 5px;box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);"></img>
 
