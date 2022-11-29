@@ -7,13 +7,20 @@ Game providers provide games to show on the market page, the game provider can b
 ```
 {
     "items":[{
-            "name":"Sample Game",
-            "Version": 1,
-            "developer": "Your game studio",
-            "feed":"URL to game feed HTML file (Optional, set to false if not using game feed)",
-            "info":"A sample game for coal launcher",
-            "banner":"URL to banner image (Must be raw link)",
-            "download":"URL to download the game (Currently only supports single file HTML files)"
+            "name":"Sample Game", //the name of your game
+
+            "Version": 1, //the version of your game card, will be added in a future update
+
+            "developer": "Your game studio", //the name of the game publisher
+
+            "feed":"false", //a feed or wiki for your game, set to false if not needed
+
+            "info":"A sample game for coal launcher", //description of your game
+
+            "banner":"url/to/game/banner.png", //url to game banner
+
+            "download":"url/to/game.html" //url to the html file of the game, only supports single html files at the moment
+
         }]
 }
 ```
