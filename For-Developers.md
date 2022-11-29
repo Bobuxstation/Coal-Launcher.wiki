@@ -1,6 +1,6 @@
 # Welcome to the Coal-Launcher wiki!
 
-This page will be giving documentation on how to make your own game provider.
+This page will be giving documentation for developers on how to modify the coal launcher client.
 
 ## Creating a custom game provider
 Game providers provide games to show on the market page. They are basically just JSON files which can be put on any hosting provider or can be a local file.
