@@ -25,3 +25,6 @@ Game providers provide games to show on the market page, the game provider can b
 }
 ```
 Above is the template for creating a JSON game provider. Make sure to change some options and your custom game provider is ready! You can package custom coal launcher clients with custom JSON provider, but it may need some source code to be modified.
+
+## The game feed
+The game feed allows you to put guide, information or even a wiki to your game page. Note that the game feed uses an iframe and may not be supported or even allowed on some website hosting services. 
