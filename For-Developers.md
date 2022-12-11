@@ -7,19 +7,19 @@ Game providers provide games to show on the market page. They are basically just
 ```
 {
     "items":[{
-            "name":"Sample Game", //the name of your game
+            "name": "", //the name of your game
 
             "Version": 1, //the version of your game card, will be added in a future update
 
-            "developer": "Your game studio", //the name of the game publisher
+            "developer": "", //the name of the game publisher
 
-            "feed":"false", //a feed or wiki for your game, set to false if not needed
+            "feed": "false", //a feed or wiki for your game, set to false if not needed
 
-            "info":"A sample game for coal launcher", //description of your game
+            "info": "", //description of your game
 
-            "banner":"url/to/game/banner.png", //url to game banner
+            "banner": "", //url to game banner
 
-            "download":"url/to/game.html" //url to the html file of the game, only supports single html files at the moment
+            "download": "" //url to the html file of the game, only supports single html files at the moment
 
         }]
 }
