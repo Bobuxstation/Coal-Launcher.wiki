@@ -30,7 +30,7 @@ Above is the template for creating a JSON game provider. Make sure to change som
 ## The game feed
 The game feed allows you to put guide, information or even a wiki to your game page. Note that the game feed uses an iframe and may not be supported or even allowed on some website hosting services. 
 
-## The game type
+## The game types
 Starting version 1.1.4, coal launcher will support launching executable and flash games. Here are all the supported game types:
 - html5
 - flash
