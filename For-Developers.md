@@ -19,8 +19,9 @@ Game providers provide games to show on the market page. They are basically just
 
             "banner": "", //url to game banner
 
-            "download": "" //url to the html file of the game, only supports single html files at the moment
+            "download": "", //url to the html file of the game, only supports single html files at the moment
 
+            "type": "html5" //starting version 1.1.4, coal launcher will require the game type
         }]
 }
 ```
@@ -28,3 +29,9 @@ Above is the template for creating a JSON game provider. Make sure to change som
 
 ## The game feed
 The game feed allows you to put guide, information or even a wiki to your game page. Note that the game feed uses an iframe and may not be supported or even allowed on some website hosting services. 
+
+## The game type
+Starting version 1.1.4, coal launcher will support launching executable and flash games. Here are all the supported game types:
+- html5
+- flash
+- executable
