@@ -1,7 +1,5 @@
 # Creating a custom game repository
-Game repositories provide games to show on the market page. They are basically just JSON files which can be put on any hosting provider or can be a local file. Below is a template for creating a JSON game repository. Make sure to change some options and your custom game repository is ready to use! You can package custom coal launcher clients with custom JSON repositories, but you may need to modify parts of the source code.
-
-Extensions allow the launcher to have more features and themes allow the launcher to be customized. to add an extension or a theme to your game repository you can add the following:
+Game repositories serve as JSON files for showcasing games on the market page, hosted online or locally. Customize your JSON game repository using our template. While bundling custom coal launcher clients is possible, note that source code modifications may be necessary. Extensions add features, while themes personalize the experience.
 
 ## Games:
 ```jsonc
@@ -20,10 +18,10 @@ Extensions allow the launcher to have more features and themes allow the launche
 ```
 
 ### Game feed
-The game feed allows you to put guide, information or even a wiki to your game page. Note that the game feed uses an iframe and may not be supported or even allowed on some website hosting services. 
+The game feed allows you to put guide and information to your game page. Note that the game feed uses an iframe and may not be supported or even allowed on some website hosting services. 
 
 ### Supported game types
-Starting version 1.1.4, coal launcher will support launching executable and flash games. Here are all the supported game types:
+Starting version 1.1.4, coal launcher supports launching executable and flash games. Here are all the supported game types:
 - html5
 - flash
 - executable
@@ -54,7 +52,7 @@ Starting version 1.1.4, coal launcher will support launching executable and flas
 ```
 
 # Creating your own theme
-Themes allow the launcher to have its own unique look. To make a theme for the launcher, you can follow the CSS template below. An easy way to make a theme for the launcher is to use the built-in DevTools of the launcher and experiment!
+Themes allow the launcher to have its own unique look. To make a theme for the launcher, you can follow the CSS template below. An easy way to make a theme for the launcher is to use the built-in DevTools of the launcher and start experimenting!
 ```css
 /* The theme template for Coal-Launcher */
 
