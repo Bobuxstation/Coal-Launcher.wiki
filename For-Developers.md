@@ -39,6 +39,8 @@ Starting version 1.1.4, coal launcher supports launching executable and flash ga
     "type" : "extension" // The type
 },
 ```
+### Creating your first extension
+Extensions are seamlessly integrated into the launcher interface, featuring their dedicated tab for easy access. You can create one by using HTML, CSS, and JavaScript, you can create extensions that enhance user experience and functionality. Access the Coal API [here](#html5-player-&-extension-api) to unlock the full potential of your extensions.
 ## Themes:
 ```jsonc
 {
@@ -51,7 +53,7 @@ Starting version 1.1.4, coal launcher supports launching executable and flash ga
 },
 ```
 
-# Creating your own theme
+### Creating your own theme
 Themes allow the launcher to have its own unique look. To make a theme for the launcher, you can follow the CSS template below. An easy way to make a theme for the launcher is to use the built-in DevTools of the launcher and start experimenting!
 ```css
 /* The theme template for Coal-Launcher */
