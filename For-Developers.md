@@ -1,5 +1,9 @@
 # Creating a custom game repository
 Game repositories provide games to show on the market page. They are basically just JSON files which can be put on any hosting provider or can be a local file. Below is a template for creating a JSON game repository. Make sure to change some options and your custom game repository is ready to use! You can package custom coal launcher clients with custom JSON repositories, but you may need to modify parts of the source code.
+
+Extensions allow the launcher to have more features and themes allow the launcher to be customized. to add an extension or a theme to your game repository you can add the following:
+
+## Games:
 ```jsonc
 {
     "items":[{
@@ -15,18 +19,16 @@ Game repositories provide games to show on the market page. They are basically j
 }
 ```
 
-## Game feed
+### Game feed
 The game feed allows you to put guide, information or even a wiki to your game page. Note that the game feed uses an iframe and may not be supported or even allowed on some website hosting services. 
 
-## Supported game types
+### Supported game types
 Starting version 1.1.4, coal launcher will support launching executable and flash games. Here are all the supported game types:
 - html5
 - flash
 - executable
 - link
 
-# Extensions and themes in your repository
-Extensions allow the launcher to have more features and themes allow the launcher to be customized. to add an extension or a theme to your game repository you can add the following:
 ## Extensions:
 ```jsonc
 {
