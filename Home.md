@@ -1,5 +1,5 @@
 # Welcome to the Coal-Launcher wiki!
-Coal launcher is a client to view and play games from the AB Coal website or other game providers. 
+Coal launcher is a client to view and play games from the AB Coal website or other repositories. 
 This wiki page will show the basics of coal launcher and a documentation for developers.
 
 ## How To Run
