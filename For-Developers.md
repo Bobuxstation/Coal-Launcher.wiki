@@ -1,5 +1,5 @@
 # Creating a custom game repository
-Game repositories provide games to show on the market page. They are basically just JSON files which can be put on any hosting provider or can be a local file. Below is a template for creating a JSON game repository. Make sure to change some options and your custom game repository is ready! You can package custom coal launcher clients with custom JSON repositories, but it may need some source code to be modified.
+Game repositories provide games to show on the market page. They are basically just JSON files which can be put on any hosting provider or can be a local file. Below is a template for creating a JSON game repository. Make sure to change some options and your custom game repository is ready to use! You can package custom coal launcher clients with custom JSON repositories, but you may need to modify parts of the source code.
 ```jsonc
 {
     "items":[{
@@ -15,10 +15,10 @@ Game repositories provide games to show on the market page. They are basically j
 }
 ```
 
-## The game feed
+## Game feed
 The game feed allows you to put guide, information or even a wiki to your game page. Note that the game feed uses an iframe and may not be supported or even allowed on some website hosting services. 
 
-## The game types
+## Supported game types
 Starting version 1.1.4, coal launcher will support launching executable and flash games. Here are all the supported game types:
 - html5
 - flash
@@ -26,20 +26,20 @@ Starting version 1.1.4, coal launcher will support launching executable and flas
 - link
 
 # Extensions and themes in your repository
-Extensions allows the launcher to have more features and themes allow the launcher to be customized. to add an extension or a theme to your game repository you can add the following:
-## For Extensions:
+Extensions allow the launcher to have more features and themes allow the launcher to be customized. to add an extension or a theme to your game repository you can add the following:
+## Extensions:
 ```jsonc
-        {
-            "name":"HorangHill", // The name of the extension
-            "developer": "Horang Studios", // The developer
-            "info":"Easily play HorangHill on coal launcher!", // Description
-            "banner":"https://horanghill.web.app/css/horanghillstartingplace.png", // Banner Art
-            "link":"https://horanghill.web.app", // The website the extension will show when it is opened
-            "icon":"fa-solid fa-square-h", // Fontawesome icon for the extensions tab icon
-            "type" : "extension" // The type
-        },
+{
+    "name":"HorangHill", // The name of the extension
+    "developer": "Horang Studios", // The developer
+    "info":"Easily play HorangHill on coal launcher!", // Description
+    "banner":"https://horanghill.web.app/css/horanghillstartingplace.png", // Banner Art
+    "link":"https://horanghill.web.app", // The website the extension will show when it is opened
+    "icon":"fa-solid fa-square-h", // Fontawesome icon for the extensions tab icon
+    "type" : "extension" // The type
+},
 ```
-## For themes:
+## Themes:
 ```jsonc
         {
             "name":"Ocean Breeze", // Theme name
@@ -52,7 +52,7 @@ Extensions allows the launcher to have more features and themes allow the launch
 ```
 
 # Creating your own theme
-Themes allow the launcher to have their own unique looks. To make a theme for the launcher, you can follow this CSS template:
+Themes allow the launcher to have its own unique look. To make a theme for the launcher, you can follow the CSS template below. An easy way to make a theme for the launcher is to use the built-in DevTools of the launcher and experiment!
 ```css
 /* The theme template for Coal-Launcher */
 
@@ -79,4 +79,98 @@ Themes allow the launcher to have their own unique looks. To make a theme for th
     --sidebarNavigationButtonHover: #4d4d4d;
 }
 ```
-An easy way to make a theme for the launcher is to use the built-in DevTools of the launcher and experiment!
+
+# HTML5 player & extension API
+Starting version 1.3.3, coal launcher has added an API for adding games, game providers, achievements or spawning a HTML5/Flash player from an extension or a player.
+
+## coalAPI.newMedal
+```
+coalAPI.newMedal({
+    "game": String, 
+    "title": String, 
+    "desc": String, 
+    "banner": String
+})
+```
+A function to give an achievement to the player, stored on the achievement tab. (supported in both player and extensions)
+
+`game` : Name of the game
+
+`title` : Title of the achievement
+
+`desc` : Description of the achievement
+
+`banner`: Banner image URL
+
+## coalAPI.spawnPlayer
+```
+coalAPI.spawnPlayer({
+    name: String,
+    dir: String,
+    banner: String
+})
+```
+A function to spawn a HTML5 player window. (Supported only by extensions)
+
+`name` : Name of the game
+
+`dir` : URL to the website/HTML file
+
+`banner`: Banner image URL
+
+## coalAPI.spawnFlashPlayer
+```
+coalAPI.spawnFlashPlayer({
+    name: String,
+    dir: String,
+    banner: String
+})
+```
+A function to spawn a Flash player window. (Only supports loading from websites, Supported only by extensions)
+
+`name` : Name of the game
+
+`dir` : URL to the SWF file
+
+`banner`: Banner image URL
+
+## coalAPI.addProvider
+```
+coalAPI.addProvider({
+    name: String,
+    JSONDir: String
+})
+```
+A function to add a game repository. (Supported only by extensions)
+
+`name` : Name of the game repository
+
+`JSONDir` : URL to the JSON file
+
+## coalAPI.addGame
+```
+coalAPI.addGame({
+    name: String,
+    feed: String,
+    ver: Int,
+    dev: String,
+    banner: String,
+    dir: String,
+    type: String
+})
+```
+A function to add a game. (Supported only by extensions)
+
+`name` : Name of the game
+
+`feed` : URL to the website/HTML file. refer to [Game feed](#game-feed) for more information
+
+`ver` : Version of the game
+
+`dev` : Developer name
+
+`banner` : Banner image URL
+
+`dir` : URL to the website/HTML file
+
+`type` : type of the game. refer to [Supported game types](#supported-game-types) for more information
