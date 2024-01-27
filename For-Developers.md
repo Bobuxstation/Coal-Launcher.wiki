@@ -41,14 +41,14 @@ Starting version 1.1.4, coal launcher supports launching executable and flash ga
 ```
 ## Themes:
 ```jsonc
-        {
-            "name":"Ocean Breeze", // Theme name
-            "developer": "ABSTUDIO", // Developer
-            "info":"This theme uses cool, blue-green tones to create a calming, oceanic feel.", // Description
-            "banner":"assets/abpattern.png", // Banner Art
-            "link":"https://bobuxstation.github.io/Coal-Web/themes/Ocean Breeze.css", // Link To CSS
-            "type" : "theme" // The type
-        },
+{
+    "name":"Ocean Breeze", // Theme name
+    "developer": "ABSTUDIO", // Developer
+    "info":"This theme uses cool, blue-green tones to create a calming, oceanic feel.", // Description
+    "banner":"assets/abpattern.png", // Banner Art
+    "link":"https://bobuxstation.github.io/Coal-Web/themes/Ocean Breeze.css", // Link To CSS
+    "type" : "theme" // The type
+},
 ```
 
 # Creating your own theme
